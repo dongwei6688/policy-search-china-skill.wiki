@@ -1,1 +1,41 @@
-Welcome to the policy-search-china-skill wiki!
+# policy-search-china-skill
+
+**国内政策文件搜索与引用** — Hermes Agent Skill
+
+搜索国务院、工信部、国家数据局、国资委、国家能源局、发改委、网信办等权威信源的政策文件，提取逐字引文，生成结构化 HTML 汇编。
+
+---
+
+## 快速安装
+
+```bash
+# 1. 克隆技能到本地
+git clone git@github.com:dongwei6688/policy-search-china-skill.git \
+  ~/.hermes/skills/research/policy-search-china
+
+# 2. 运行初始化（创建目录、校验完整性）
+python3 ~/.hermes/skills/research/policy-search-china/scripts/init.py
+
+# 3. 在 Hermes 中使用
+# 告诉代理："帮我搜索人工智能相关政策"
+```
+
+## 快速示例
+
+```bash
+# 搜索单个主题
+python3 ~/.hermes/skills/research/policy-search-china/scripts/rebuild_policy_html.py --topic 智慧城市
+
+# 批量重建预设主题（人工智能、工业互联网等5个）
+python3 ~/.hermes/skills/research/policy-search-china/scripts/rebuild_policy_html.py --all
+```
+
+输出文件保存在 `~/.hermes/output/` 目录，可直接在浏览器打开。
+
+---
+
+## 目录
+
+- [📖 使用指南](Usage) — 完整工作流与命令参考
+- [🏗️ 架构说明](Architecture) — 系统空间 + 用户空间分层设计
+- [📋 更新日志](Changelog) — 版本历史
