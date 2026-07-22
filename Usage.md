@@ -56,7 +56,7 @@ python3 scripts/rebuild_policy_html.py --help
 |------|------|---------|
 | 国务院 | gov.cn | `site:gov.cn 政策` |
 | 工信部 | miit.gov.cn | `site:miit.gov.cn` |
-| 国家数据局 | ndrc.gov.cn | `site:ndrc.gov.cn` |
+| 国家数据局 | nda.gov.cn | `site:nda.gov.cn` |
 | 国资委 | sasac.gov.cn | `site:sasac.gov.cn` |
 | 国家能源局 | nea.gov.cn | `site:nea.gov.cn` |
 | 发改委 | ndrc.gov.cn | `site:ndrc.gov.cn 政策` |

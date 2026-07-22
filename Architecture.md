@@ -47,8 +47,9 @@
 | `nea.json` | 国家能源局 |
 | `miit.json` | 工信部 |
 | `gov.json` | 国务院、中国政府网 |
-| `ndrc.json` | 发改委、国家数据局 |
+| `ndrc.json` | 发改委 |
 | `sasac.json` | 国资委 |
+| `nda.json` | 国家数据局 |
 | `cac.json` | 网信办 |
 
 ## 更新安全
