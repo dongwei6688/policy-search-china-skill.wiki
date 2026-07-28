@@ -5,24 +5,30 @@
 本 Skill 采用 **分层叠加** 架构，将"技能本体"与"用户数据"分离：
 
 ```
-~/.hermes/
-├── skills/research/policy-search-china/     ← 系统空间（只读，更新替换）
-│   ├── SKILL.md
-│   ├── scripts/
-│   │   ├── init.py
-│   │   └── rebuild_policy_html.py
-│   └── cache/  (预装索引 + HTML原文)
-│
-└── data/policy-search-china/               ← 用户空间（读写，永不覆盖）
-    ├── cache/    (用户搜索时自动写入的条目)
-    ├── config/   (用户偏好配置)
-    └── output/   (生成的 HTML 文件)
+安装目录（系统空间，只读，更新替换）:
+  Hermes 手动安装:  ~/.hermes/skills/policy-search-china/
+  npx skills 安装:   ~/.agents/skills/policy-search-china/
+
+用户数据目录（用户空间，读写，永不覆盖）:
+  ~/.hermes/data/policy-search-china/
 ```
+
+### 目录结构
 
 | 空间 | 路径 | 特性 |
 |------|------|------|
-| **系统空间** | `skills/research/policy-search-china/` | 只读，Skill 更新时 `git pull` 整体替换 |
+| **系统空间** | `skills/policy-search-china/` | 只读，Skill 更新时整体替换 |
 | **用户空间** | `data/policy-search-china/` | 读写，用户自己搜到的政策，更新时永不覆盖 |
+
+系统空间包含：
+- `SKILL.md` — 技能定义与完整工作流
+- `scripts/` — 初始化与搜索脚本
+- `cache/` — 预装政策索引（7 信源 JSON）+ HTML/PDF 原文
+
+用户空间包含：
+- `cache/` — 用户搜索时自动写入的政策条目
+- `config/` — 用户偏好配置
+- `output/` — 生成的 HTML 汇编文件
 
 ## 搜索缓存流程
 
@@ -72,7 +78,7 @@
 
 ## 更新安全
 
-| 内容 | `git pull` 更新后 |
+| 内容 | 更新后 |
 |------|------------------|
 | SKILL.md / scripts/ | 替换为新版 |
 | 系统预装缓存 | 替换为新版 |
@@ -87,7 +93,7 @@
 | **用户空间优先** | 用户搜索到的政策写入用户空间，系统更新不覆盖 |
 | **同文号不默认覆盖** | 搜索时实时对比，不一致则建议+等用户决定 |
 | **只建议，不处置** | 用户空间是用户的数据，尊重用户的选择权 |
-| **零部署成本** | `git clone` + `python3 init.py` 即可使用 |
+| **零部署成本** | `npx skills add` 或 `git clone` + `python3 init.py` 即可使用 |
 
 ## 自我进化
 
