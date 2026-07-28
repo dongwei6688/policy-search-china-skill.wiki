@@ -23,9 +23,6 @@ git clone git@github.com:dongwei6688/policy-search-china-skill.git \
 
 # 2. 运行初始化（创建目录、校验完整性）
 python3 ~/.hermes/skills/policy-search-china/scripts/init.py
-
-# 3. 在 Hermes 中使用
-# 告诉代理："帮我搜索人工智能相关政策"
 ```
 
 两种安装方式共用同一用户数据目录 `~/.hermes/data/policy-search-china/`，切换方式不会丢失缓存。
