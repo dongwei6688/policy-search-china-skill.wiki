@@ -1,5 +1,11 @@
 # 更新日志
 
+## v1.9.8 (2026-07-28)
+
+### Fixed
+- **SKILL.md Core Workflow 代码修复**：新增 import 块、空缓存守卫、文件句柄修复、hits 空守卫
+- **ndrc.json 数据修复**：3 条格式标签修正（`format: pdf` → `html`）
+
 ## v1.9.7 (2026-07-28)
 
 ### Changed
