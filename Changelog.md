@@ -1,5 +1,25 @@
 # 更新日志
 
+## v1.9.6 (2026-07-28)
+
+### Changed
+- **移除 SKILL.md 中 mermaid 流程图**：Agent 不渲染，保留文字说明
+- **精简 Setup 节双空间架构描述**：详细信息收敛到 reference 文件
+
+## v1.9.5 (2026-07-28)
+
+### Changed
+- **重构 SKILL.md**：按 anthropics 官方规范精简至 124 行（此前 726 行），新增 Decision Guide 决策表
+- **新增 references/ 目录**：拆分出 3 个 reference 文件：
+  - `references/policy-sources.md` — 信源体系（部委域名、缓存映射、归属规则）
+  - `references/search-strategies.md` — 搜索策略（关键词组合、精确查找/全面扫描模式）
+  - `references/output-format.md` — 输出格式（HTML 规范、代码模板、已知限制）
+
+## v1.9.4 (2026-07-28)
+
+### Fixed
+- **data_elements_scenarios_guide.pdf OCR 文本提取**：457 页扫描件完成 OCR，配套 .txt 文件可用，补齐此前缺失的 PDF 全文搜索能力
+
 ## v1.9.2 (2026-07-28)
 
 ### Fixed
