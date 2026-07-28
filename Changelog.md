@@ -1,3 +1,12 @@
+## v2.0.0 (2026-07-28)
+
+### Added
+- 18 原子操作 + 4 条执行链（broad/cross/locate/trace）
+- AND 交集模式
+
+### Changed
+- SKILL.md 重构为意图路由 + 5 阶段流水线
+
 ## v1.9.10 (2026-07-28)
 
 ### Added
