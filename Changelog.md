@@ -3,7 +3,7 @@
 ## v1.9.7 (2026-07-28)
 
 ### Changed
-- **每位 Phase 加可执行代码示例**：Phase 0-5 全部嵌入可执行的 Python 代码块（缓存扫描、段落提取、HTML 高亮输出）
+- **每个 Phase 加可执行代码示例**：Phase 0-5 全部嵌入可执行的 Python 代码块（缓存扫描、段落提取、HTML 高亮输出）
 - **Two-Stage Principle 改为具体搜索计划示例**：不再抽象描述，直接展示"人工智能+能源"真实搜索计划格式
 - **去除 Overview 冗余描述**：功能描述合并到 H1 摘要行
 - **去除 Phase 描述的 reference 文件依赖**：Agent 读完主文件即可直接执行，无需先翻 reference
