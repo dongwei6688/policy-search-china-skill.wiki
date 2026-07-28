@@ -19,7 +19,7 @@
 **推荐方式（跨平台，兼容 Hermes / OpenClaw / Workbuddy / Claude Code 等）：**
 
 ```bash
-npx skills add dongwei6688/policy-search-china-skill
+npx skills add https://github.com/dongwei6688/policy-search-china-skill --skill policy-search-china
 ```
 
 **手动安装（Hermes Agent）：**
