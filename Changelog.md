@@ -1,3 +1,11 @@
+## v2.1.0 (2026-07-28)
+
+### Added
+- URL五层降级策略（L1-L5）
+
+### Fixed
+- sasac.gov.cn/miit.gov.cn 访问修复
+
 ## v2.0.2 (2026-07-28)
 
 ### Fixed
