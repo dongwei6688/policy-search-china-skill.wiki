@@ -11,7 +11,7 @@
 
 - 补充信源说明与发版检查清单（`references/policy-sources.md`、`references/运维清单`）
 
-## v2.53.1 (2026-10-14)
+## v2.53.1 (2026-10-09)
 
 ### Docs
 
